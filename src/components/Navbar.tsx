@@ -45,7 +45,7 @@ export function Navbar() {
     <>
       <nav
         data-lenis-prevent
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        className={`fixed top-0 left-0 right-0 z-[110] transition-all duration-300 ${
           isScrolled
             ? "bg-beige-100/95 backdrop-blur-md shadow-soft"
             : "bg-beige-100/0"
@@ -144,7 +144,7 @@ export function Navbar() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setIsMobileMenuOpen(false)}
-              className="fixed inset-0 bg-text-primary/20 backdrop-blur-sm z-40 lg:hidden"
+              className="fixed inset-0 bg-text-primary/20 backdrop-blur-sm z-[105] lg:hidden"
             />
 
             {/* Menu Panel */}
@@ -153,7 +153,7 @@ export function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
-              className="fixed top-0 right-0 bottom-0 w-full max-w-sm bg-beige-100 z-50 lg:hidden
+              className="fixed top-0 right-0 bottom-0 w-full max-w-sm bg-beige-100 z-[115] lg:hidden
                        shadow-soft-xl overflow-y-auto"
             >
               <div className="p-6">
