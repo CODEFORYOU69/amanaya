@@ -1,0 +1,122 @@
+{
+  "common": {
+    "skipIntro": "Saltar introducción",
+    "loading": "Cargando...",
+    "back": "Volver",
+    "close": "Cerrar",
+    "more": "Saber más",
+    "discover": "Descubrir",
+    "explore": "Explorar",
+    "viewAll": "Ver todo"
+  },
+  "nav": {
+    "home": "Inicio",
+    "suites": "Suites",
+    "experiences": "Experiencias",
+    "gallery": "Galería",
+    "services": "Servicios y Bienestar",
+    "location": "Ubicación",
+    "contact": "Contacto",
+    "book": "Reservar"
+  },
+  "hero": {
+    "title": "Un refugio de serenidad en el corazón de Marrakech",
+    "subtitle": "Donde la artesanía marroquí se encuentra con el lujo contemporáneo",
+    "cta": "Reservar su estancia",
+    "cta2": "Descubrir las suites"
+  },
+  "suites": {
+    "title": "Las Suites",
+    "subtitle": "Cada suite cuenta una historia, tejida con tradiciones ancestrales y confort moderno",
+    "cta": "Ver todas las suites",
+    "suite1": {
+      "name": "Suite Zellige",
+      "description": "Mosaicos artesanales y terraza privada con vistas al Atlas",
+      "features": "45m² · Terraza privada · Vista Atlas"
+    },
+    "suite2": {
+      "name": "Suite Palmeraie",
+      "description": "Jardín interior exuberante y bañera de tadelakt esculpida",
+      "features": "55m² · Jardín privado · Spa"
+    },
+    "suite3": {
+      "name": "Suite Real",
+      "description": "Ático con azotea panorámica y piscina infinita",
+      "features": "85m² · Azotea · Piscina privada"
+    }
+  },
+  "experiences": {
+    "title": "Experiencias Auténticas",
+    "subtitle": "Momentos preciosos, diseñados para despertar sus sentidos",
+    "exp1": {
+      "name": "Viaje Culinario",
+      "description": "Clases de cocina privadas con nuestro chef en un riad histórico"
+    },
+    "exp2": {
+      "name": "Ritual Hammam",
+      "description": "Ceremonia de purificación tradicional con jabón negro y exfoliación"
+    },
+    "exp3": {
+      "name": "Exploración de Zocos",
+      "description": "Visita guiada privada a artesanos y tesoros ocultos de la medina"
+    }
+  },
+  "gallery": {
+    "title": "Galería",
+    "subtitle": "Una mirada al arte de vivir en AMANAYA"
+  },
+  "services": {
+    "title": "Servicios y Bienestar",
+    "subtitle": "Cada detalle pensado para su absoluto confort",
+    "service1": {
+      "name": "Spa y Hammam",
+      "description": "Tratamientos ancestrales y terapias holísticas"
+    },
+    "service2": {
+      "name": "Conserjería",
+      "description": "Servicio personalizado 24/7 para orquestar sus deseos"
+    },
+    "service3": {
+      "name": "Gastronomía",
+      "description": "Cocina refinada marroquí-mediterránea, en terraza o en habitación"
+    }
+  },
+  "location": {
+    "title": "En el Corazón de Marrakech",
+    "subtitle": "A pocos pasos de la plaza Jemaa el-Fna y los jardines Majorelle",
+    "address": "12 Derb Sidi Ahmed Soussi, Marrakech 40000, Marruecos"
+  },
+  "contact": {
+    "title": "Reservar su estancia",
+    "subtitle": "Nuestro equipo le responderá lo antes posible",
+    "form": {
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "checkin": "Fecha de llegada",
+      "checkout": "Fecha de salida",
+      "guests": "Número de huéspedes",
+      "message": "Mensaje (opcional)",
+      "submit": "Enviar solicitud",
+      "sending": "Enviando...",
+      "success": "¡Su solicitud ha sido enviada con éxito!",
+      "error": "Ocurrió un error. Por favor, inténtelo de nuevo."
+    },
+    "info": {
+      "phone": "+212 524 XX XX XX",
+      "email": "contact@amanaya.ma",
+      "hours": "Todos los días, 8h - 22h"
+    }
+  },
+  "footer": {
+    "tagline": "El arte de la hospitalidad marroquí",
+    "follow": "Síguenos",
+    "newsletter": "Suscríbase a nuestro boletín",
+    "newsletterPlaceholder": "Su correo electrónico",
+    "newsletterButton": "Suscribirse",
+    "legal": "Aviso legal",
+    "privacy": "Política de privacidad",
+    "terms": "Términos y condiciones",
+    "copyright": "© 2025 AMANAYA. Todos los derechos reservados."
+  }
+}

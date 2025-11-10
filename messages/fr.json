@@ -1,0 +1,128 @@
+{
+  "common": {
+    "skipIntro": "Passer l'introduction",
+    "loading": "Chargement...",
+    "back": "Retour",
+    "close": "Fermer",
+    "more": "En savoir plus",
+    "discover": "Découvrir",
+    "explore": "Explorer",
+    "viewAll": "Tout voir",
+    "doorWelcome": "Bienvenue à AMANAYA",
+    "doorKnock": "Frappez à la porte pour entrer",
+    "doorKnockTwice": "Touchez 2 fois",
+    "doorKnockAgain": "Encore une fois...",
+    "doorScroll": "Scrollez pour entrer",
+    "tagline": "L'art de l'hospitalité marocaine"
+  },
+  "nav": {
+    "home": "Accueil",
+    "suites": "Suites",
+    "experiences": "Expériences",
+    "gallery": "Galerie",
+    "services": "Services & Bien-être",
+    "location": "Localisation",
+    "contact": "Contact",
+    "book": "Réserver"
+  },
+  "hero": {
+    "title": "Un refuge de sérénité au cœur de Marrakech",
+    "subtitle": "Où l'artisanat marocain rencontre le luxe contemporain",
+    "cta": "Réserver votre séjour",
+    "cta2": "Découvrir les suites"
+  },
+  "suites": {
+    "title": "Les Suites",
+    "subtitle": "Chaque suite raconte une histoire, tissée de traditions ancestrales et de confort moderne",
+    "cta": "Voir toutes les suites",
+    "suite1": {
+      "name": "Suite Zellige",
+      "description": "Mosaïques artisanales et terrasse privée avec vue sur l'Atlas",
+      "features": "45m² · Terrasse privée · Vue Atlas"
+    },
+    "suite2": {
+      "name": "Suite Palmeraie",
+      "description": "Jardin intérieur verdoyant et bain à remous en tadelakt sculpté",
+      "features": "55m² · Jardin privé · Spa"
+    },
+    "suite3": {
+      "name": "Suite Royale",
+      "description": "Penthouse avec rooftop panoramique et piscine à débordement",
+      "features": "85m² · Rooftop · Piscine privée"
+    }
+  },
+  "experiences": {
+    "title": "Expériences Authentiques",
+    "subtitle": "Des moments précieux, conçus pour éveiller vos sens",
+    "exp1": {
+      "name": "Voyage Culinaire",
+      "description": "Cours de cuisine privés avec notre chef dans un riad historique"
+    },
+    "exp2": {
+      "name": "Rituel Hammam",
+      "description": "Cérémonie de purification traditionnelle avec savon noir et gommage"
+    },
+    "exp3": {
+      "name": "Exploration Souks",
+      "description": "Visite guidée privée des artisans et trésors cachés de la médina"
+    }
+  },
+  "gallery": {
+    "title": "Galerie",
+    "subtitle": "Un aperçu de l'art de vivre à l'AMANAYA"
+  },
+  "services": {
+    "title": "Services & Bien-être",
+    "subtitle": "Chaque détail pensé pour votre confort absolu",
+    "service1": {
+      "name": "Spa & Hammam",
+      "description": "Soins ancestraux et thérapies holistiques"
+    },
+    "service2": {
+      "name": "Conciergerie",
+      "description": "Service personnalisé 24/7 pour orchestrer vos désirs"
+    },
+    "service3": {
+      "name": "Gastronomie",
+      "description": "Cuisine raffinée maroco-méditerranéenne, sur terrasse ou en chambre"
+    }
+  },
+  "location": {
+    "title": "Au Cœur de Marrakech",
+    "subtitle": "À quelques pas de la place Jemaa el-Fna et des jardins Majorelle",
+    "address": "12 Derb Sidi Ahmed Soussi, Marrakech 40000, Maroc"
+  },
+  "contact": {
+    "title": "Réserver votre séjour",
+    "subtitle": "Notre équipe vous répond dans les plus brefs délais",
+    "form": {
+      "name": "Nom complet",
+      "email": "Adresse e-mail",
+      "phone": "Téléphone",
+      "checkin": "Date d'arrivée",
+      "checkout": "Date de départ",
+      "guests": "Nombre d'invités",
+      "message": "Message (optionnel)",
+      "submit": "Envoyer la demande",
+      "sending": "Envoi en cours...",
+      "success": "Votre demande a été envoyée avec succès !",
+      "error": "Une erreur est survenue. Veuillez réessayer."
+    },
+    "info": {
+      "phone": "+212 524 XX XX XX",
+      "email": "contact@amanaya.ma",
+      "hours": "Tous les jours, 8h - 22h"
+    }
+  },
+  "footer": {
+    "tagline": "L'art de l'hospitalité marocaine",
+    "follow": "Suivez-nous",
+    "newsletter": "Inscrivez-vous à notre newsletter",
+    "newsletterPlaceholder": "Votre e-mail",
+    "newsletterButton": "S'inscrire",
+    "legal": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions générales",
+    "copyright": "© 2025 AMANAYA. Tous droits réservés."
+  }
+}

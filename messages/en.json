@@ -1,0 +1,128 @@
+{
+  "common": {
+    "skipIntro": "Skip introduction",
+    "loading": "Loading...",
+    "back": "Back",
+    "close": "Close",
+    "more": "Learn more",
+    "discover": "Discover",
+    "explore": "Explore",
+    "viewAll": "View all",
+    "doorWelcome": "Welcome to AMANAYA",
+    "doorKnock": "Knock on the door to enter",
+    "doorKnockTwice": "Tap twice",
+    "doorKnockAgain": "One more time...",
+    "doorScroll": "Scroll to enter",
+    "tagline": "The art of Moroccan hospitality"
+  },
+  "nav": {
+    "home": "Home",
+    "suites": "Suites",
+    "experiences": "Experiences",
+    "gallery": "Gallery",
+    "services": "Services & Wellness",
+    "location": "Location",
+    "contact": "Contact",
+    "book": "Book"
+  },
+  "hero": {
+    "title": "A haven of serenity in the heart of Marrakech",
+    "subtitle": "Where Moroccan craftsmanship meets contemporary luxury",
+    "cta": "Book your stay",
+    "cta2": "Explore the suites"
+  },
+  "suites": {
+    "title": "The Suites",
+    "subtitle": "Each suite tells a story, woven from ancestral traditions and modern comfort",
+    "cta": "View all suites",
+    "suite1": {
+      "name": "Zellige Suite",
+      "description": "Handcrafted mosaics and private terrace with Atlas views",
+      "features": "45m² · Private terrace · Atlas view"
+    },
+    "suite2": {
+      "name": "Palmeraie Suite",
+      "description": "Lush indoor garden and sculpted tadelakt soaking tub",
+      "features": "55m² · Private garden · Spa"
+    },
+    "suite3": {
+      "name": "Royal Suite",
+      "description": "Penthouse with panoramic rooftop and infinity pool",
+      "features": "85m² · Rooftop · Private pool"
+    }
+  },
+  "experiences": {
+    "title": "Authentic Experiences",
+    "subtitle": "Precious moments, crafted to awaken your senses",
+    "exp1": {
+      "name": "Culinary Journey",
+      "description": "Private cooking classes with our chef in a historic riad"
+    },
+    "exp2": {
+      "name": "Hammam Ritual",
+      "description": "Traditional purification ceremony with black soap and exfoliation"
+    },
+    "exp3": {
+      "name": "Souk Exploration",
+      "description": "Private guided tour of artisans and hidden treasures of the medina"
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "A glimpse into the art of living at AMANAYA"
+  },
+  "services": {
+    "title": "Services & Wellness",
+    "subtitle": "Every detail crafted for your absolute comfort",
+    "service1": {
+      "name": "Spa & Hammam",
+      "description": "Ancestral treatments and holistic therapies"
+    },
+    "service2": {
+      "name": "Concierge",
+      "description": "24/7 personalized service to orchestrate your desires"
+    },
+    "service3": {
+      "name": "Gastronomy",
+      "description": "Refined Moroccan-Mediterranean cuisine, on terrace or in-room"
+    }
+  },
+  "location": {
+    "title": "In the Heart of Marrakech",
+    "subtitle": "Steps away from Jemaa el-Fna square and Majorelle gardens",
+    "address": "12 Derb Sidi Ahmed Soussi, Marrakech 40000, Morocco"
+  },
+  "contact": {
+    "title": "Book your stay",
+    "subtitle": "Our team will respond to you as soon as possible",
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone",
+      "checkin": "Check-in date",
+      "checkout": "Check-out date",
+      "guests": "Number of guests",
+      "message": "Message (optional)",
+      "submit": "Send request",
+      "sending": "Sending...",
+      "success": "Your request has been sent successfully!",
+      "error": "An error occurred. Please try again."
+    },
+    "info": {
+      "phone": "+212 524 XX XX XX",
+      "email": "contact@amanaya.ma",
+      "hours": "Every day, 8am - 10pm"
+    }
+  },
+  "footer": {
+    "tagline": "The art of Moroccan hospitality",
+    "follow": "Follow us",
+    "newsletter": "Subscribe to our newsletter",
+    "newsletterPlaceholder": "Your email",
+    "newsletterButton": "Subscribe",
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "terms": "Terms and conditions",
+    "copyright": "© 2025 AMANAYA. All rights reserved."
+  }
+}
